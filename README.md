@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a technology enthusiast pursuing a Bachelor's degree in Information Technology <br>Management. I am passionate about web development, software engineering<br>, artificial intelligence and modern technology.
+I am a technology enthusiast pursuing a Bachelor's degree in Information Technology Management.I am passionate about web development, software engineering, artificial intelligence and modern technology.
 
 
 ## 🌐 Socials:
